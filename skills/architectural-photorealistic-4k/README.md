@@ -1,2 +1,2 @@
-# Architectural photorealistic 4K skill
-Read SKILL.md. Run python scripts/install.py PATH on a GPU workstation with Git to clone upstream dependencies. Install compatible PyTorch and upstream requirements in a dedicated environment following their READMEs. Obtain licensed matching checkpoint and ControlNet weights. Build and validate a source-resolution tiled img2img graph in ComfyUI before production. Run python scripts/verify.py source.jpg output.png (requires Pillow). This package is not a registered ChatGPT skill and has no tested executable rendering graph yet.
+# Architectural rendering skill
+SKILL.md is the canonical ChatGPT-native workflow. External installation scripts, repository references and Colab notebook are optional archival references only and must not be executed by default. Native generation resolution and exact geometry are not guaranteed; verify outputs and report limitations.
