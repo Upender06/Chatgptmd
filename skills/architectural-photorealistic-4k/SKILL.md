@@ -10,3 +10,6 @@ description: Render architectural source images photorealistically at exact orig
 5. Inspect representative region before full rendering. Composite protected source regions where necessary. Reject seams, pixel bursts, blur and geometry drift; restart from original. Never upscale defective outputs.
 6. Verify exact dimensions with scripts/verify.py and inspect at 100% and 200%. Deliver lossless PNG; disclose native versus resampled output and limitations. Do not claim physical ray tracing from diffusion.
 7. See references/repositories.md and scripts/install.py. A validated local workflow and model weights are prerequisites; this file does not install an app skill or execute a render.
+
+## Runtime fallback and persistence
+Personal non-commercial use only, subject to each dependency and model license. If local GPU is unavailable, use setup-colab.ipynb interactively with an available GPU; do not tunnel a web UI or bypass quotas. This notebook only clones dependencies and checks GPU. Never claim it renders until a validated graph and weights are installed and tested. Canonical skill: https://github.com/Upender06/Chatgptmd/tree/main/skills/architectural-photorealistic-4k . On future render requests retrieve this file when GitHub access is available. Do not silently substitute a lower-resolution or non-generative result.
